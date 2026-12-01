@@ -1,0 +1,38 @@
+SOC SECURITY INVESTIGATION REPORT
+========================================
+Generated: 2026-11-30 19:59:29.672271
+Total Login Attempts: 987
+Successful Logins: 889
+Failed Logins: 98
+Failed Login Percentage: 9.93%
+
+SECURITY ALERTS
+========================================
+Alert: Potential brute-force attack
+IP Address: 198.51.100.50
+Failed Attempts: 5
+Severity: MEDIUM
+Recommendation: Investigate the source IP and review related authentication activity.
+------------------------------
+Alert: Potential brute-force attack
+IP Address: 203.0.113.50
+Failed Attempts: 5
+Severity: MEDIUM
+Recommendation: Investigate the source IP and review related authentication activity.
+------------------------------
+Alert: Successful login after repeated failures
+IP Address: 198.51.100.50
+Failed Attempts: 5
+Severity: HIGH
+Recommendation: Investigate the source IP and review related authentication activity.
+------------------------------
+Alert: Potential password spraying attack
+IP Address: 203.0.113.75
+Failed Attempts: 5
+Severity: LOW
+Recommendation: Investigate the source IP and review related authentication activity.
+------------------------------
+
+INVESTIGATION SUMMARY
+========================================
+4 potential security alert(s) detected.
